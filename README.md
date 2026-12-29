@@ -1,93 +1,133 @@
 <div align="center">
 
-# Hi, I'm femad  👋
+# Hi, I'm femad 👋
 
-### IoT Engineering Undergraduate · AI Agent Engineering · Multi-Sensor Fusion · Intelligent Optimization
+### AI Agent Engineering · AI Product · Enterprise Digitalization
 
-一名热爱 AI Agent 开发的本科生，专注于智能体工程化（Agent Harness）、多源融合定位、智能优化与嵌入式系统开发。
+郑州大学物联网工程本科生，关注 AI Agent 工程化与产品实践。
 
-[![GitHub](https://img.shields.io/badge/GitHub-Femad--6-181717?style=flat-square&logo=github)](https://github.com/Femad-6)
-[![Email](https://img.shields.io/badge/Email-lsqfemad%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:lsqfemad@gmail.com)
+**从业务需求与领域建模出发，把 AI 能力转化为可验证、可维护的工具与工作流程。**
+
+[GitHub](https://github.com/Femad-6) · [Email](mailto:lsqfemad@gmail.com)
 
 </div>
 
 ## About Me / 关于我
 
-- 🤖 AI Agent 工程：Agent Harness 质量门禁、多智能体编排、可信 RAG 知识系统与 Evidence-to-IR 确定性编译
-- 🧭 融合定位研究：GNSS/IMU/PDR 多源融合定位、时序建模与地图约束
-- 🦾 嵌入式与物联网：ESP32、多传感器融合、嵌入式控制与机器人交互
-- 🧠 智能优化算法：VRP、EVRP、VRP-UAV 等组合优化问题
-
-> I am an IoT Engineering undergraduate at Zhengzhou University, focusing on AI agent harness engineering, multi-sensor fusion positioning, intelligent optimization, and embedded systems.
+- **AI Agent 工程化**：围绕 Skill、工具调用与多角色协作构建 Agent Harness，通过权限边界、确定性校验和独立验收提高交付可靠性。
+- **产品与业务建模**：关注企业数字化场景中的需求拆解、流程设计、领域模型与验收标准，推动业务规则向可执行配置转化。
+- **工程与研究基础**：持续开展可信 RAG、桌面插件、多源融合定位与智能优化实践，重视问题复现、证据追溯和端到端验证。
 
 ## Internship Experience / 实习经历
 
-### 🏢 超聚变数字技术有限公司 (xFusion Digital Technologies)
+### 超聚变数字技术有限公司 · xFusion Digital Technologies
 
-**产品与 AI 工程化实习生（企业数字化平台与 AI Agent 方向）** · *2026.10 – Present*
+**产品与 AI 工程化实习生（企业数字化平台与 AI Agent 方向）**  
+*2026.10 – 至今*
 
-围绕企业存量业务系统向新一代低代码平台迁移、研发项目管理域（IPD/PPM）业务建模验收，以及企业级 AI Agent 自动化研发工具链开展实践。
+围绕企业业务流程向新一代低代码平台迁移、研发项目管理域（IPD/PPM）建模与验收，实践 AI 辅助交付工具链。
 
-**Core Deliverables / 核心工作产出**
+- **AI 辅助业务流程迁移**：设计并实现“源系统只读取证 → Flow IR 编译 → 原生组件部署”流水线，独立完成 **28 条跨部门审批流及配套台账**迁移，支持复杂条件分支、循环审批与主子表动态权限；接入组织人事、ERP 物料/采购订单与实时待办等企业 API，将单流构建周期由人工数天缩短至**分钟至数十分钟级**，保持可视化设计器原生兼容。
+- **Agent 质量保障与验收提效**：构建“生命周期 Hook + **32 项线上配置回读检查** + 独立验收 Agent”三层质量门禁，验证权限隔离、非法输入阻断、驳回重审及终态写锁等关键场景；通过事件日志分析、模型推理配置解耦与批量探针，将单轮运行态全链路验收由 **50+ 分钟压缩至 5 分钟以内**。
+- **业务需求拆解与领域建模**：运用 DDD 方法梳理存量研发管理系统 **39 张业务表与 77 条逻辑关联**，完成 **47 个业务实体、315 项属性与 52 条关联关系**的模型收敛评审，建立覆盖 **110 条业务需求**的双向追溯，支撑新平台业务模型评审与需求对齐。
+- **产品验收与知识交付**：针对项目管理平台 **8 大模块**设计并执行 **177 条原子测试用例**，发现并建档 **39 项功能及权限边界缺陷**；将工程实践整理为《AI 增强软件开发》交互式技术分享课件。
 
-- **业务需求拆解与 DDD 领域建模**：研读存量研发管理系统 **39 张业务表与 77 条逻辑关联**，运用 **DDD（领域驱动设计）** 方法完成集成项目管理域五层递进建模，将复杂业务收敛为 **47 个正式实体、315 项属性与 52 条关联关系**（实现 **110/110 条需求 100% 可追溯**）；设计并执行全 **8 大模块 177 条原子测试用例**运行态实测，定位建档 **39 项功能与权限边界缺陷**
-- **跨平台审批流自动化迁移与网关集成**：搭建“源系统只读采集 → 中间表示（`Flow IR`）编译 → 原生组件分波次部署”自动化工具链，独立完成 **28 条**跨部门审批流与数据台账（涵盖最长 43 节点链路、跨区域条件分支、分批收货循环回路及主子表节点级动态权限）的端到端还原，接入组织人事、ERP 物料/采购订单与实时待办等企业 API 网关，将单条复杂流程交付周期由人工数天缩短至**分钟至数十分钟级**
-- **自动化合规门禁、独立红队验收与团队赋能**：构建静态契约扫描、线上实时回读审计与独立红队代理验收流水线，实现名下 **112 张页面、28 条工作流与 122 个业务函数**线上审计 **`0 Error / 0 Warning`**；封装零硬编码跨用户复用工具包，并独立输出《AI 增强软件开发》17 页交互式技术分享课件
+<details>
+<summary><strong>实现细节与验证范围</strong></summary>
 
-**What I Learned & Gained / 实习阶段具体收获**
+### 迁移工具链
 
-1. **工程思维跃迁：学会把“重复业务配置”转化为“领域建模 + IR 编译器”问题**
-   - **认知转变**：入职初期面对繁琐的跨系统配表与表单拖拽，不再停留在单次手工搬运，而是养成“第一次手工探路摸清契约，第二次立即抽象中间表示（IR）写编译器与校验脚本”的工程习惯。
-   - **具体收获**：掌握了如何从零散业务文档中区分“角色/动作/规则”与“持久化数据实体”（开发图连通性校验脚本单次自动拦截 **400+ 处**跨表悬空引用与孤岛字段），学会将有环退回审批转译为无环 DAG 状态机，并确保生成产物 **100% 兼容可视化设计器二次编辑保存**（零黑盒注入）。
-2. **AI 交付可靠性：摸透大模型“假完成”陷阱，建立“不信口头报喜、只认服务端回读与逆向实测”的验证闭环**
-   - **真实踩坑**：实战中多次遇到“保存接口返回 `200` 但前端打开白屏/空画布”、“开发 Agent 自写自测改弱断言混过关”、“修复校验提示但脏数据已静默落库”等典型故障。
-   - **具体收获**：学会设计**三道确定性防线**——① 生命周期 Hook 拦截未验真完工；② 直接调用消费端真实加载接口拉回线上配置全量比对；③ 引入无源码读取权限的**空白上下文红队子代理**执行“非法输入零脏写阻断 + 驳回重审 + 完结态写锁”对抗实测，彻底消除自评盲区。
-3. **Agent 架构与性能优化：掌握隐性知识蒸馏、上下文瘦身与多智能体延迟治理**
-   - **具体收获**：学会将散乱的群聊记录、会议纪要与冲突编码规范消解蒸馏为**四层渐进式 Skill**（`SKILL.md` 路由 + 按需 `references/` + 确定性 `scripts/` + `evals` 盲测），将常驻 `AGENTS.md` 上下文精简 **77%**；学会基于会话事件日志定位性能瓶颈（识别重型模型推理等待占总耗时 **88%+**），通过“主重子轻”模型解耦、调用预算熔断与声明式批量 CLI，把单轮端到端红队验收耗时从 **50+ 分钟压降至 5 分钟以内**。
-4. **企业级协作与安全规范：建立多人共享环境防覆盖、凭据解耦与跨角色沟通意识**
-   - **具体收获**：在多人共用同一应用与测试库的真实环境中，掌握了**“工号归属预检 + 独立槽位号段隔离 + 发布前实时回读幂等合并 + 测试数据留痕还原”**协作铁律；掌握将外部网关密钥下沉至平台托管数据源（业务代码零明文凭据）的安全集成方式，并学会将底层 JSON 配置前置转化为业务方易读的《业务规则与验收对账单》，显著降低跨部门对齐返工。
-5. **技术迁移与反哺：将企业级工程标准迁移至个人 AI 知识工作台与科研系统研发**
-   - **具体收获**：将实习锤炼的“确定性校验门禁、TDD 最小复现排障、跨层契约扫描”反哺至个人桌面端 AI 科研与知识库项目，独立落地 **BM25 + 增量向量混合检索（RRF）**、**引用“标号-定位-语义”三轴防幻觉审计**、双栏学术 PDF 字体乱码检测自愈、基于 **MCP** 的多组件插件架构，以及构建产物与本地安装副本 SHA-256 + 冷启动握手一致性校验。
+- 以源端只读取证和结构化中间表示（Flow IR）分离业务语义与目标平台配置，通过分波次部署生成可二次编辑的原生组件。
+- 已迁移流程包含最长 **43 节点**链路、跨区域条件网关、分批循环及 **1:N 主子表节点级动态权限**。
+- 将外部网关凭据交由平台托管数据源管理，封装跨用户隔离复用的迁移工具包。
 
-## Research & Projects / 科研与项目
+### 可靠性与性能
 
-### 🛰️ Multi-Source Fusion Positioning for Challenging GNSS Environments
+- 将生成角色与只读审查、独立运行态验收角色分离，以消费端配置回读和实际运行结果判定交付状态，而非仅依赖接口成功响应或 Agent 自述。
+- 在既定 **32 项检查**范围内，对名下在用的 **112 张页面、28 条工作流与 122 个自定义函数**执行线上回读审计，结果为 `0 Error / 0 Warning`。
+- 已执行场景的单轮全链路验收耗时为 **5 分钟以内**，增量复测为 **≤ 90 s**；这些结果不等同于平台零缺陷，也不代表所有场景均已覆盖。
+- 采用渐进式 Skill 与按需加载，将顶层 `AGENTS.md` 常驻上下文精简 **77%**，并引入调用预算与权限边界控制。
 
-面向城市峡谷、室内外过渡等弱 GNSS 场景，研究高可靠连续定位方法。
+> 时间指标对应上述实践中的单流构建与验收轮次，不包含全部需求沟通或项目交付周期。企业内部源码、业务数据与配置不在个人公开仓库中展示。
 
-- 构建 GNSS/IMU/PDR 多源融合算法框架，完成惯导误差建模与 EKF 状态更新
-- 设计 **Rule-guided GRU-Rscale** 观测可信度模块
-- 引入 CAD 地图可通行区域不等式约束
-- 在弱信号遮挡与异常观测测试中，实现高可靠连续定位，P95 定位精度提升 **78%**
-- 以第一作者身份撰写 EI 期刊论文（在投）
+</details>
 
-[View BeiDou-related code →](https://github.com/Femad-6/BeiDou-Code)
+## AI Agent & Product Projects / AI Agent 与产品项目
 
-### 🦾 ESP32 Multi-Sensor Wearable Robotic Arm Control
+### Agent Skills & Engineering Harness
 
-基于 ESP32-S3、IMU 与柔性传感器构建穿戴式体感控制系统，解决手部动作与机械臂自由度匹配问题。
+**场景：让跨项目重复使用的 Agent 工程经验成为可维护、可校验的工作规范。**
 
-- 完成多通道传感器数据实时采集与动作映射
-- 使用 EMA 滤波与零偏标定，将数据标准差降低 **60%**
-- 实现端到端延迟 **< 150 ms** 的低延迟稳定控制
-- 构建低成本、可复现的嵌入式控制系统
+- 整理个人实战技能与第三方通用技能，覆盖项目接管、领域建模、规范驱动变更、调试和交付验证；明确区分来源与许可证。
+- 沉淀渐进式 Skill、生成与审查角色分离、确定性脚本及评测用例，将提示词约定转化为可执行检查。
+- 提供同步预览、完整性校验与来源哈希记录；仅公开经过脱敏、许可明确且允许再分发的通用内容。
 
-[View project →](https://github.com/Femad-6/Robot-arm-esp32)
+**关键词：** `Agent Harness` · `Skills` · `Context Engineering` · `Deterministic Verification`
 
-### 🚚 Intelligent Logistics Route Optimization
+[查看项目 →](https://github.com/Femad-6/my-skills)
 
-围绕 VRP、EVRP 与 VRP-UAV 等复杂配送场景开展算法设计与 Web 应用开发。
+### Lumen Market / 流明插件市场
 
-- 研究并改进遗传算法，设计自适应适应度函数、启发式基因修补策略与多层级复合编码
-- 综合考虑载重、电量、时间窗、充电行为及配送成本等约束
-- 使用 Flask、Socket.IO、NumPy 与 Matplotlib 实现实时求解和结果可视化
-- 已获得 **3 项软件著作权**
+**场景：在 AI 桌面宿主中串联插件发现、来源查验、安装与更新。**
 
-[EV Route Optimizer](https://github.com/Femad-6/ChargePath-Optimizer) · [UAV-Vehicle Delivery Optimization](https://github.com/Femad-6/UAV-Vehicle-Delivery-Optimization-System)
+- 开发 DeepSeek Harness 插件市场，聚合 npm、GitHub 与用户添加的安装源，提供搜索、详情、安装诊断与更新管理。
+- 以宿主官方管理器为安装入口，区分明确失败、取消与状态未知；设计兼容性检查、来源校验及有条件的回退路径，避免不确定状态下重复安装。
+- 提供配置备份、只读恢复差异预览及受限的卸载重装流程，让用户能够了解变更范围与失败后的恢复状态。
+
+**关键词：** `Plugin Architecture` · `Product Workflow` · `Compatibility` · `Failure Recovery`
+
+[查看项目 →](https://github.com/Femad-6/dsh-lumen-market)
+
+### MoonPet / 月伴
+
+**场景：让用户直观看到 Agent 的任务状态、待审批操作与专注进度。**
+
+- 在 MIT 开源项目基础上开发状态联动插件，将真实会话事件映射为思考、工作、等待审批、完成与异常等反馈，支持多会话状态聚合和审批定位。
+- 实现番茄钟、多语言界面与可配置提醒，兼顾交互反馈、专注期间的低打扰体验及本地配置持久化。
+- 不新增模型调用、不代替用户审批；明确社区插件定位与第三方代码来源。
+
+**关键词：** `Agent UX` · `Event-driven UI` · `Human-in-the-loop` · `Desktop Plugin`
+
+[查看项目 →](https://github.com/Femad-6/deepseek-moonpet)
+
+## Research & Other Projects / 科研与其他项目
+
+<details>
+<summary><strong>多源融合定位、嵌入式控制与智能优化</strong></summary>
+
+### 多源融合定位 · Multi-Source Fusion Positioning
+
+面向城市峡谷、室内外过渡等弱 GNSS 场景，研究连续定位方法。
+
+- 构建 GNSS/IMU/PDR 多源融合框架，完成惯导误差建模与 EKF 状态更新。
+- 设计 Rule-guided GRU-Rscale 观测可信度模块，引入 CAD 地图可通行区域约束。
+- 在弱信号遮挡与异常观测测试中，P95 定位精度提升 **78%**；以第一作者身份撰写 EI 期刊论文（在投）。
+
+[查看相关代码 →](https://github.com/Femad-6/BeiDou-Code)
+
+### ESP32 多传感器穿戴式机械臂控制
+
+基于 ESP32-S3、IMU 与柔性传感器，实现动作采集与机械臂控制。
+
+- 完成多通道传感器采集和动作映射，使用 EMA 滤波与零偏标定，将数据标准差降低 **60%**。
+- 实现端到端延迟 **< 150 ms** 的低延迟控制，形成可复现的嵌入式系统。
+
+[查看项目 →](https://github.com/Femad-6/Robot-arm-esp32)
+
+### 智能物流路径优化
+
+围绕 VRP、EVRP 与 VRP-UAV 场景，开展算法设计与 Web 应用开发。
+
+- 改进遗传算法的适应度函数、基因修补策略和复合编码，处理载重、电量、时间窗、充电与配送成本约束。
+- 使用 Flask、Socket.IO、NumPy 与 Matplotlib 实现实时求解和结果可视化；获得 **3 项软件著作权**。
+
+[电动车路径优化 →](https://github.com/Femad-6/ChargePath-Optimizer) · [无人机与车辆协同配送 →](https://github.com/Femad-6/UAV-Vehicle-Delivery-Optimization-System)
+
+</details>
 
 ## Selected Achievements / 代表奖项
 
-| Competition / 竞赛 | Award / 奖项 | Date |
+| 竞赛 | 奖项 | 时间 |
 |---|---|---:|
 | 全国大学生数学建模大赛 | 省级一等奖 | 2025.11 |
 | 全国大学生物联网设计竞赛 | 西北赛区一等奖 | 2026.08 |
@@ -96,47 +136,19 @@
 | 第十六届蓝桥杯全国软件和信息技术竞赛 C/C++ A 组 | 省级二等奖 | 2025.05 |
 | 第十六届全国大学生数学竞赛（非数学 A 类） | 省级二等奖 | 2024.12 |
 
-## Tech Stack / 技术栈
+## Toolkit / 技术与方法
 
-**Programming & Web**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript%20%2F%20Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue%203-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-EF6C00?style=flat-square)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
-
-**AI Agent & Software Engineering**
-
-`Agent Harness` · `MCP` · `Progressive Skills` · `Hybrid RAG` · `Evidence-to-IR Compiler` · `DDD Modeling` · `Deterministic E2E Gates` · `SQLite / MySQL`
-
-**Embedded & IoT**
-
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
-![IoT](https://img.shields.io/badge/IoT-Multi--Sensor%20Systems-4C8BF5?style=flat-square)
-
-**Algorithms & Applications**
-
-`Multi-Sensor Fusion` · `EKF` · `GNSS/IMU/PDR` · `GRU` · `TCN` · `Genetic Algorithms` · `VRP/EVRP` · `Flask` · `HTML/CSS` · `WeChat Mini Program`
-
-## GitHub Statistics
-
-<div align="center">
-
-![Li Shiqi's GitHub stats](https://github-readme-stats.vercel.app/api?username=Femad-6&show_icons=true&hide_border=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Femad-6&layout=compact&hide_border=true&theme=transparent)
-
-</div>
+| 方向 | 技术与方法 |
+|---|---|
+| AI Agent 工程 | Agent Harness、渐进式 Skills、多角色编排、MCP、权限与预算控制 |
+| 产品与业务分析 | 需求拆解、业务流程设计、DDD、需求追溯、功能与权限验收 |
+| 知识与可靠性 | BM25 / 向量混合检索、RRF、引用追溯、Evidence-to-IR、配置回读与端到端验证 |
+| 软件开发 | Python、JavaScript / Node.js、Vue 3、Flask、SQLite / MySQL |
+| 科研与嵌入式 | C/C++、MATLAB、LaTeX、ESP32、EKF、GRU、遗传算法 |
 
 ## Contact / 联系我
 
-- GitHub: [@Femad-6](https://github.com/Femad-6)
-- Email: [lsqfemad@gmail.com](mailto:lsqfemad@gmail.com)
+- GitHub：[Femad-6](https://github.com/Femad-6)
+- Email：[lsqfemad@gmail.com](mailto:lsqfemad@gmail.com)
 
-欢迎围绕 AI Agent 工程化、智能物联网、融合定位、嵌入式系统及智能优化算法进行交流与合作。
-
-> Feel free to reach out for discussions and collaboration on AI agent engineering, intelligent IoT, positioning, embedded systems, and optimization algorithms.
-
+欢迎交流 **AI Agent 工程化、AI 产品、企业数字化与开发者工具**。
