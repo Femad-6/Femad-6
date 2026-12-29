@@ -54,17 +54,13 @@
 
 ## AI Agent & Product Projects / AI Agent 与产品项目
 
-### Agent Skills & Engineering Harness
+### Agent Engineering Lab / Agent 工程实践
 
-**场景：让跨项目重复使用的 Agent 工程经验成为可维护、可校验的工作规范。**
+**场景：围绕 Agent 开发流程开展学习与工程实践。**
 
-- 整理个人实战技能与第三方通用技能，覆盖项目接管、领域建模、规范驱动变更、调试和交付验证；明确区分来源与许可证。
-- 沉淀渐进式 Skill、生成与审查角色分离、确定性脚本及评测用例，将提示词约定转化为可执行检查。
-- 提供同步预览、完整性校验与来源哈希记录；仅公开经过脱敏、许可明确且允许再分发的通用内容。
+整理 Agent 开发学习记录、工程模式与示例项目，作为持续学习与实践的项目仓库。
 
-**关键词：** `Agent Harness` · `Skills` · `Context Engineering` · `Deterministic Verification`
-
-[查看项目 →](https://github.com/Femad-6/my-skills)
+[查看仓库（私有，需授权）→](https://github.com/Femad-6/agent-engineering-lab)
 
 ### Lumen Market / 流明插件市场
 
@@ -73,8 +69,6 @@
 - 开发 DeepSeek Harness 插件市场，聚合 npm、GitHub 与用户添加的安装源，提供搜索、详情、安装诊断与更新管理。
 - 以宿主官方管理器为安装入口，区分明确失败、取消与状态未知；设计兼容性检查、来源校验及有条件的回退路径，避免不确定状态下重复安装。
 - 提供配置备份、只读恢复差异预览及受限的卸载重装流程，让用户能够了解变更范围与失败后的恢复状态。
-
-**关键词：** `Plugin Architecture` · `Product Workflow` · `Compatibility` · `Failure Recovery`
 
 [查看项目 →](https://github.com/Femad-6/dsh-lumen-market)
 
@@ -85,8 +79,6 @@
 - 在 MIT 开源项目基础上开发状态联动插件，将真实会话事件映射为思考、工作、等待审批、完成与异常等反馈，支持多会话状态聚合和审批定位。
 - 实现番茄钟、多语言界面与可配置提醒，兼顾交互反馈、专注期间的低打扰体验及本地配置持久化。
 - 不新增模型调用、不代替用户审批；明确社区插件定位与第三方代码来源。
-
-**关键词：** `Agent UX` · `Event-driven UI` · `Human-in-the-loop` · `Desktop Plugin`
 
 [查看项目 →](https://github.com/Femad-6/deepseek-moonpet)
 
